@@ -17,7 +17,6 @@ let package = Package(
             path: ".",
             sources: [
                 "src/parser.c",
-                "src/scanner.c",
             ],
             resources: [
                 .copy("queries")
